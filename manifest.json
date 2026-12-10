@@ -1,0 +1,11 @@
+{
+  "name": "ReL AI Film Studio",
+  "short_name": "ReL Film Studio",
+  "description": "Studio produksi film AI terpadu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#091326",
+  "theme_color": "#0b1730",
+  "lang": "id"
+}
